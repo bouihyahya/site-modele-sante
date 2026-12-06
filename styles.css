@@ -260,7 +260,7 @@ em { font-style: italic; font-weight: 300; }
 .soins__preview img { width: 100%; height: 100%; object-fit: cover; }
 
 /* ============ Band ============ */
-.band { position: relative; min-height: 110svh; display: grid; align-items: end; overflow: hidden; color: var(--light); }
+.band { position: relative; min-height: 92svh; display: grid; align-items: end; overflow: hidden; color: var(--light); }
 .band__img { position: absolute; inset: -12% 0; }
 .band__img img { width: 100%; height: 100%; object-fit: cover; }
 .band::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(23, 36, 31, .05) 30%, rgba(23, 36, 31, .82)); }

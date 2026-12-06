@@ -183,7 +183,11 @@
       if (goingDown && y > 160 && !(menu && menu.classList.contains('is-open'))) header.classList.add('is-hidden');
       else if (goingUp || y < 160) header.classList.remove('is-hidden');
     }
-    if (mbar && hero) mbar.classList.toggle('is-on', y > hero.offsetHeight * 0.6);
+    if (mbar && hero) {
+      const rdv = document.getElementById('rdv');
+      const rdvVisible = rdv && rdv.getBoundingClientRect().top < vh;
+      mbar.classList.toggle('is-on', y > hero.offsetHeight * 0.6 && !rdvVisible);
+    }
     lastY = y;
 
     if (reduce) return;
