@@ -46,13 +46,13 @@
   /* ---------- Intro, then hero ---------- */
   const start = () => {
     root.classList.add('is-loaded');
-    setTimeout(() => $$('.hero [data-split], .hero [data-reveal]').forEach((el) => el.classList.add('is-in')), reduce ? 0 : 650);
+    setTimeout(() => $$('.hero [data-split], .hero [data-reveal]').forEach((el) => el.classList.add('is-in')), reduce ? 0 : 380);
   };
   const ready = Promise.race([
     Promise.all([document.fonts ? document.fonts.ready : null, new Promise((r) => (document.readyState === 'complete' ? r() : window.addEventListener('load', r, { once: true })))]),
-    new Promise((r) => setTimeout(r, 1800)),
+    new Promise((r) => setTimeout(r, 1200)),
   ]);
-  ready.then(() => setTimeout(start, reduce ? 0 : 700));
+  ready.then(() => setTimeout(start, reduce ? 0 : 300));
 
   /* ---------- Reveal on scroll ---------- */
   const io = new IntersectionObserver((entries) => {
@@ -90,7 +90,7 @@
     if (!menu || !menu.classList.contains('is-open')) return;
     menu.classList.remove('is-open');
     burger.setAttribute('aria-expanded', 'false');
-    burger.setAttribute('aria-label', 'Ouvrir le menu');
+    burger.setAttribute('aria-label', burger.dataset.labelOpen || 'Menu');
     if (lenis) lenis.start();
     setTimeout(() => { if (!menu.classList.contains('is-open')) menu.hidden = true; }, 800);
   }
@@ -99,7 +99,7 @@
     menu.hidden = false;
     requestAnimationFrame(() => requestAnimationFrame(() => menu.classList.add('is-open')));
     burger.setAttribute('aria-expanded', 'true');
-    burger.setAttribute('aria-label', 'Fermer le menu');
+    burger.setAttribute('aria-label', burger.dataset.labelClose || 'Menu');
     if (lenis) lenis.stop();
   });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeMenu(); });
@@ -218,6 +218,20 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('resize', onScroll);
   update();
+
+  /* ---------- Map: loaded only on request (no Google cookies before consent) ---------- */
+  $$('[data-map]').forEach((box) => {
+    const btn = $('[data-map-load]', box);
+    if (!btn) return;
+    btn.addEventListener('click', () => {
+      const frame = document.createElement('iframe');
+      frame.src = box.dataset.src;
+      frame.title = box.dataset.title || '';
+      frame.referrerPolicy = 'no-referrer-when-downgrade';
+      box.innerHTML = '';
+      box.appendChild(frame);
+    });
+  });
 
   /* ---------- Year ---------- */
   const yr = $('[data-year]');

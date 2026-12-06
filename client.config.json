@@ -1,0 +1,51 @@
+{
+  "site": {
+    "url": "https://bouihyahya.github.io/site-modele-sante/",
+    "languages": ["fr", "ar"],
+    "defaultLanguage": "fr",
+    "demo": true,
+    "assetVersion": "3"
+  },
+  "cabinet": {
+    "name": "Noor",
+    "schemaType": "Physiotherapy",
+    "phone": "+212522000000",
+    "phoneDisplay": "05 22 00 00 00",
+    "whatsapp": "212600000000",
+    "mapsQuery": "Boulevard Zerktouni, Casablanca",
+    "address": {
+      "street": "Boulevard Zerktouni",
+      "postalCode": "20000",
+      "city": "Casablanca",
+      "region": "Casablanca-Settat",
+      "country": "MA"
+    },
+    "openingHours": [
+      { "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:30", "closes": "19:00" },
+      { "days": ["Saturday"], "opens": "09:00", "closes": "13:00" }
+    ]
+  },
+  "theme": {
+    "bg": "#EEEAE3",
+    "bg2": "#E5DFD5",
+    "ink": "#1C2B27",
+    "inkSoft": "#52615C",
+    "accent": "#A65A3A",
+    "accentLight": "#E2B49A",
+    "dark": "#17241F"
+  },
+  "images": {
+    "hero": { "src": "images/hero.webp", "width": 1600, "height": 1067 },
+    "cabinet": { "src": "images/cabinet.webp", "width": 1800, "height": 1197 },
+    "parcours": { "src": "images/mains.webp", "width": 1400, "height": 933 },
+    "praticien": { "src": "images/praticien.webp", "width": 1000, "height": 1500 },
+    "services": [
+      { "src": "images/epaule.webp", "width": 900, "height": 600 },
+      { "src": "images/dos.webp", "width": 900, "height": 601 },
+      { "src": "images/genou.webp", "width": 900, "height": 600 },
+      { "src": "images/sport.webp", "width": 900, "height": 506 },
+      { "src": "images/equilibre.webp", "width": 900, "height": 1350 },
+      { "src": "images/reeducation.webp", "width": 900, "height": 600 }
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bouihyahya.github.io/site-modele-sante/sitemap.xml
