@@ -1,0 +1,242 @@
+{
+  "lang": "fr",
+  "dir": "ltr",
+  "locale": "fr_MA",
+  "languageName": "Français",
+  "switchLabel": "FR",
+  "brand": "Cabinet Noor",
+  "logoName": "Noor",
+  "meta": {
+    "title": "Cabinet Noor · Kinésithérapie et rééducation à Casablanca",
+    "description": "Cabinet de kinésithérapie à Maârif, Casablanca. Rééducation orthopédique, du dos, du sport et de l'équilibre, sur rendez-vous. Prise en charge AMO sur prescription.",
+    "ogTitle": "Cabinet Noor · Kinésithérapie à Casablanca",
+    "ogDescription": "Retrouver le mouvement, à votre rythme. Rééducation sur rendez-vous à Maârif."
+  },
+  "ui": {
+    "skip": "Aller au contenu",
+    "homeLabel": "Cabinet Noor, accueil",
+    "profession": "Kinésithérapie",
+    "nav": {
+      "soins": "Soins",
+      "parcours": "Parcours",
+      "cabinet": "Le cabinet",
+      "infos": "Infos pratiques",
+      "faq": "Questions",
+      "rdv": "Rendez-vous"
+    },
+    "navLabel": "Navigation principale",
+    "menuLabel": "Menu mobile",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "cta": "Prendre rendez-vous",
+    "district": "Maârif, Casablanca",
+    "call": "Appeler",
+    "whatsapp": "WhatsApp",
+    "backToTop": "Retour en haut",
+    "arrowDown": "↓",
+    "arrowOut": "↗",
+    "back": "← Retour au site",
+    "switchTo": "النسخة العربية"
+  },
+  "hero": {
+    "eyebrow": "Kinésithérapie &amp; rééducation · Casablanca",
+    "title": "Retrouver le mouvement, <em>à votre rythme.</em>",
+    "lead": "Un cabinet calme à Maârif, où chaque séance est individuelle, d'une durée de quarante-cinq minutes, avec le même praticien du début à la fin.",
+    "secondary": "Découvrir les soins",
+    "imageAlt": "Main d'un kinésithérapeute posée sur le dos d'un patient pendant une séance",
+    "meta": [
+      "Séances individuelles",
+      "Sur rendez-vous",
+      "AMO · CNOPS · CNSS"
+    ]
+  },
+  "marquee": [
+    "Rééducation orthopédique",
+    "Dos &amp; posture",
+    "Sport",
+    "Équilibre &amp; prévention des chutes",
+    "Post-opératoire",
+    "Douleurs chroniques"
+  ],
+  "manifesto": {
+    "eyebrow": "Notre approche",
+    "text": "Nous prenons le temps de comprendre votre douleur avant de la traiter. Chaque séance commence par une écoute, se poursuit par un geste précis, et se termine par des exercices simples que vous pourrez refaire chez vous."
+  },
+  "services": {
+    "eyebrow": "Les soins",
+    "title": "Six domaines, <em>une même exigence.</em>",
+    "items": [
+      {
+        "title": "Rééducation orthopédique",
+        "desc": "Épaule, genou, cheville, poignet : après une entorse, une fracture ou une tendinite."
+      },
+      {
+        "title": "Dos &amp; posture",
+        "desc": "Lombalgies, cervicalgies, sciatiques : soulager, puis prévenir les récidives."
+      },
+      {
+        "title": "Post-opératoire",
+        "desc": "Prothèse, ligamentoplastie, chirurgie de l'épaule : un protocole établi avec votre chirurgien."
+      },
+      {
+        "title": "Kinésithérapie du sport",
+        "desc": "Blessure musculaire, reprise progressive, travail de la force et de la mobilité."
+      },
+      {
+        "title": "Équilibre &amp; prévention des chutes",
+        "desc": "Pour les personnes âgées et après un accident : marcher avec assurance."
+      },
+      {
+        "title": "Douleurs chroniques",
+        "desc": "Arthrose, fibromyalgie, raideurs : une prise en charge globale et régulière."
+      }
+    ]
+  },
+  "cabinet": {
+    "eyebrow": "Le cabinet",
+    "title": "Un lieu pensé pour <em>le calme.</em>",
+    "text": "Deux salles de soin fermées, une salle d'exercices lumineuse et un accès de plain-pied. Pas de salle d'attente bondée : les rendez-vous sont espacés.",
+    "imageAlt": "Salle de soin du cabinet, boiseries claires et table de kinésithérapie"
+  },
+  "parcours": {
+    "eyebrow": "Votre parcours",
+    "title": "Quatre étapes, <em>sans surprise.</em>",
+    "imageAlt": "Deux mains se tenant avec douceur",
+    "steps": [
+      {
+        "title": "Le premier rendez-vous",
+        "text": "Apportez votre prescription médicale, vos examens (radio, IRM) et une tenue souple. Nous faisons ensemble un bilan complet de quarante-cinq minutes."
+      },
+      {
+        "title": "Un plan de soins écrit",
+        "text": "Vous repartez avec des objectifs clairs, le nombre de séances prévu et le rythme conseillé. Votre médecin reçoit un compte rendu."
+      },
+      {
+        "title": "Les séances",
+        "text": "Thérapie manuelle, exercices guidés et, si utile, physiothérapie. Le même praticien vous suit à chaque séance."
+      },
+      {
+        "title": "L'autonomie",
+        "text": "Un programme d'exercices à faire chez vous, et un bilan de fin pour vérifier que les objectifs sont atteints."
+      }
+    ]
+  },
+  "praticien": {
+    "eyebrow": "Le praticien",
+    "title": "Yassine Amrani, <em>kinésithérapeute.</em>",
+    "imageAlt": "Portrait de Yassine Amrani, kinésithérapeute",
+    "bio": "Diplômé de l'Institut de formation aux carrières de santé, Yassine Amrani exerce depuis douze ans, dont six en milieu hospitalier. Il s'est spécialisé dans la rééducation de l'épaule et du genou.",
+    "facts": [
+      {
+        "label": "Formation",
+        "value": "Diplôme d'État de kinésithérapie"
+      },
+      {
+        "label": "Spécialités",
+        "value": "Thérapie manuelle, rééducation du sport"
+      },
+      {
+        "label": "Langues",
+        "value": "Arabe, darija, français, anglais"
+      }
+    ]
+  },
+  "infos": {
+    "eyebrow": "Infos pratiques",
+    "title": "Venir <em>au cabinet.</em>",
+    "addressTitle": "Adresse",
+    "addressLines": [
+      "Boulevard Zerktouni, Maârif",
+      "20000 Casablanca"
+    ],
+    "directions": "Itinéraire",
+    "hoursTitle": "Horaires",
+    "hours": [
+      {
+        "days": "Lundi – vendredi",
+        "time": "8 h 30 – 19 h"
+      },
+      {
+        "days": "Samedi",
+        "time": "9 h – 13 h"
+      },
+      {
+        "days": "Dimanche",
+        "time": "Fermé"
+      }
+    ],
+    "coverageTitle": "Prise en charge",
+    "coverage": "Les séances sur prescription médicale sont remboursables par l'AMO (CNSS, CNOPS) et la plupart des mutuelles. Nous vous remettons la feuille de soins.",
+    "mapTitle": "Carte : Maârif, Casablanca",
+    "mapButton": "Afficher la carte",
+    "mapNotice": "La carte est fournie par Google Maps, qui peut déposer des cookies. Elle ne se charge que si vous cliquez."
+  },
+  "faq": {
+    "eyebrow": "Questions fréquentes",
+    "title": "Avant <em>de venir.</em>",
+    "items": [
+      {
+        "q": "Faut-il une ordonnance ?",
+        "a": "Une prescription médicale est nécessaire pour le remboursement par l'AMO. Sans ordonnance, nous pouvons réaliser un premier bilan et vous orienter vers votre médecin si besoin."
+      },
+      {
+        "q": "Combien de séances faut-il prévoir ?",
+        "a": "Cela dépend de votre situation. Le nombre de séances est fixé après le bilan et réévalué régulièrement. Nous ne prolongeons jamais un traitement sans raison."
+      },
+      {
+        "q": "Que dois-je apporter ?",
+        "a": "Votre prescription, vos examens d'imagerie, votre carte d'assuré et une tenue confortable (short ou pantalon souple)."
+      },
+      {
+        "q": "Le cabinet est-il accessible ?",
+        "a": "Oui. Le cabinet est de plain-pied, sans marche, et une place de stationnement est réservée devant l'immeuble."
+      },
+      {
+        "q": "Comment annuler un rendez-vous ?",
+        "a": "Par téléphone ou par WhatsApp, au moins vingt-quatre heures à l'avance, pour libérer le créneau pour un autre patient."
+      }
+    ]
+  },
+  "rdv": {
+    "eyebrow": "Rendez-vous",
+    "title": "Parlons de <em>votre situation.</em>",
+    "lead": "Appelez le cabinet ou écrivez-nous sur WhatsApp. Nous vous répondons le jour même, du lundi au samedi.",
+    "callButton": "Appeler le {phone}",
+    "whatsappButton": "Écrire sur WhatsApp",
+    "whatsappMessage": "Bonjour, je souhaite prendre rendez-vous au cabinet Noor."
+  },
+  "footer": {
+    "disclaimer": "Les informations de ce site sont données à titre informatif. Elles ne remplacent pas une consultation médicale.",
+    "legalLink": "Mentions légales &amp; confidentialité",
+    "demo": "Site de démonstration · cabinet fictif"
+  },
+  "legal": {
+    "title": "Mentions légales &amp; confidentialité",
+    "metaTitle": "Mentions légales et confidentialité · Cabinet Noor",
+    "sections": [
+      {
+        "html": "<p><strong>Site de démonstration.</strong> Le Cabinet Noor et le praticien présentés sur ce site sont fictifs. Les numéros de téléphone et l'adresse servent uniquement d'exemple.</p>"
+      },
+      {
+        "title": "Éditeur du site",
+        "html": "<p>Cabinet Noor, kinésithérapie et rééducation. Boulevard Zerktouni, Maârif, 20000 Casablanca. Téléphone : 05 22 00 00 00.</p>"
+      },
+      {
+        "title": "Hébergement",
+        "html": "<p>GitHub Pages, GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>"
+      },
+      {
+        "title": "Caractère informatif",
+        "html": "<p>Les contenus de ce site présentent l'activité du cabinet et l'organisation des soins. Ils ne constituent ni une publicité ni un avis médical, et ne remplacent pas une consultation.</p>"
+      },
+      {
+        "title": "Données personnelles (loi 09-08)",
+        "html": "<p>Ce site ne contient aucun formulaire et ne dépose aucun cookie de mesure d'audience. Lorsque vous nous contactez par téléphone ou par WhatsApp, les informations que vous nous communiquez servent uniquement à organiser votre rendez-vous.</p><ul><li>Responsable du traitement : le cabinet.</li><li>Durée de conservation : le temps nécessaire au suivi des soins.</li><li>Vos droits : accès, rectification et opposition, en contactant le cabinet.</li></ul><p>La carte Google Maps ne se charge que si vous cliquez sur « Afficher la carte ». Google applique alors sa propre politique de confidentialité.</p>"
+      },
+      {
+        "title": "Crédits photos",
+        "html": "<p>Photographies : <a href=\"https://unsplash.com\" target=\"_blank\" rel=\"noopener\">Unsplash</a>, sous licence Unsplash.</p>"
+      }
+    ]
+  }
+}
